@@ -1,16 +1,31 @@
-## Hi there 👋
+# Shofi Alom
 
-<!--
-**shofialom2015/shofialom2015** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Senior Electrical Engineering Student, Western Michigan University | Founder of the Rohingya Language Institute | Software Developer | Rohingya Linguist and Advocate**
 
-Here are some ideas to get you started:
+I am an electrical engineering student focused on power systems, and I build open-source software for the Rohingya language. My work brings the Rohingya Script to every phone and computer through one standard keyboard layout.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[www.shofialom.com](https://www.shofialom.com) · [www.rohingyalanguageinstitute.org](https://www.rohingyalanguageinstitute.org) · [LinkedIn](https://www.linkedin.com/in/shofialom2015/)
+
+## Rohingya language technology
+
+| Project | What it is |
+| --- | --- |
+| [RLI Rohingya Phonetic](https://github.com/shofialom2015/rli-rohingya-keyboards) | A free, open-source keyboard for the Rohingya Script on every device: Windows, macOS and Linux computers, Android phones and tablets, iPhone and iPad, Chromebooks and web browsers. QWERTY-based and phonetic, with one standard layout. Typing engine written in Rust. MIT License. |
+| Rohingya Language Institute | An institute being established to give the Rohingya language one trusted standard for writing, dictionaries, education and technology. |
+
+## Electrical engineering
+
+- **B.S. Electrical Engineering**, Western Michigan University, power systems focus (expected December 2027)
+- **Incoming Electrical Engineer Intern, Substation**, Black & Veatch (Summer 2027)
+- **Electrical Team Co-Lead, WMU Bronco Racing EV** (Formula SAE Electric, 2022 to 2024): led an 11-member team on a formula-style electric race car and co-designed its Vehicle Control Unit in KiCad
+- **Electrical Team Member, Sunseeker Solar Car Project** (2025 to present): high-voltage battery and solar array design and simulation in MATLAB/Simulink
+- **Senior design**: power electronics for energy-harvesting floor tiles
+- ASTM NCATT Aircraft Electronics Technician (AET) · Member, IEEE and IEEE Power & Energy Society
+
+## Skills
+
+Rust · C and C++ · Java · Swift · Python · MATLAB/Simulink · KiCad · Unicode and text input · Windows Text Services Framework · macOS input methods · Linux XKB and m17n
+
+## Contact
+
+For engineering roles, collaboration on Rohingya language technology, or speaking invitations, use the contact page at [www.shofialom.com](https://www.shofialom.com).
