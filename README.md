@@ -11,7 +11,7 @@ I am an electrical engineering student focused on power systems, and I build ope
 | Project | What it is |
 | --- | --- |
 | [RLI Rohingya Phonetic](https://github.com/shofialom2015/rli-rohingya-keyboards) | A free, open-source keyboard for the Rohingya Script on every device: Windows, macOS and Linux computers, Android phones and tablets, iPhone and iPad, Chromebooks and web browsers. QWERTY-based and phonetic, with one standard layout. Typing engine written in Rust. MIT License. |
-| Rohingya Language Institute | An institute being established to give the Rohingya language one trusted standard for writing, dictionaries, education and technology. |
+| Rohingya Language Institute | An independent institute, now being established, to preserve, research and advance the Rohingya language. It will work with Rohingya speakers, teachers and scholars to develop shared standards for writing and spelling, build dictionaries and learning materials, document the spoken language and oral traditions, create open-source language technology, and advocate for the language in education and public life. |
 
 ## Electrical engineering
 
